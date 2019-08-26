@@ -13,6 +13,5 @@ They need periodic cleaning by skilled watch maker
 ## TYPES OF CLOCK
 
 ## REFERENCES
-
-## LINKS
-
+1.Instructables.com , 2.the DIY networks.com , 3.life hacker.com , 4.Do It Yourself.com , 5.You Tube, 6.craftster.com, 7.vintage Revivals,
+##Links
